@@ -1,0 +1,5 @@
+{
+  "name": "windows 11",
+  "image": "ghcr.io/mikeroyal/windows-11:latest"
+  "features": {}
+}
